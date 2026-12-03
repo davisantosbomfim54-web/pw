@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>reservar</title>
+    <link rel="stylesheet" href="css/reset.css">
+    <link rel="stylesheet" href="css/style2.css">
+    <link rel="stylesheet" href="js/scrit.js">
+</head>
+<body>
+    
+     <header class="cabecalho">
+
+        <div class="logo">
+            <h1>Monte claro</h1>
+            <span>POUSADA & NATUREZA</span>
+        </div>
+        
+        <nav class="menu">
+            <a href="sobrenos.html">Sobre nós</a>
+            <a href="index.html">Início</a>
+            <a href="acomodacoes.html">Acomodações</a>
+            <a href="atraçoes.html">Atrações</a>
+            <a href="galeria.html">Galeria</a>
+        </nav>
+    
+        <a href="#" class="botao">Obrigado pela sua escolha!!!</a>
+    </header>
+
+
+    <main>
+
+        <section class="banner">
+
+            <div class="banner-texto">
+                <h2>Faça sua reserva</h2>
+
+                <p>
+                    Seu momento de tranquilidade começa aqui.
+                    Venha viver uma experiência especial na natureza.
+                </p>
+            </div>
+
+        </section>
+
+
+        <section class="area-reserva">
+
+            <div class="titulo-reserva">
+
+                <span>MONTE CLARO</span>
+
+                <h2>Planeje sua hospedagem</h2>
+
+                <p>
+                    Preencha os dados abaixo para solicitar sua reserva.
+                </p>
+
+            </div>
+
+
+            <form id="formReserva">
+
+                <div class="grupo-campos">
+
+                    <div class="campo">
+                        <label for="nome">Nome completo</label>
+                        <input type="text" id="nome" placeholder="Digite seu nome" required>
+                    </div>
+
+                    <div class="campo">
+                        <label for="email">E-mail</label>
+                        <input type="email" id="email" placeholder="seuemail@email.com" required>
+                    </div>
+
+                </div>
+
+
+                <div class="grupo-campos">
+
+                    <div class="campo">
+                        <label for="telefone">Telefone</label>
+                        <input type="tel" id="telefone" placeholder="(00) 00000-0000" required>
+                    </div>
+
+                    <div class="campo">
+                        <label for="hospedes">Quantidade de hóspedes</label>
+
+                        <select id="hospedes" required>
+                            <option value="">Selecione</option>
+                            <option value="1">1 hóspede</option>
+                            <option value="2">2 hóspedes</option>
+                            <option value="3">3 hóspedes</option>
+                            <option value="4">4 hóspedes</option>
+                            <option value="5">5 hóspedes</option>
+                        </select>
+
+                    </div>
+
+                </div>
+
+
+                <div class="grupo-campos">
+
+                    <div class="campo">
+                        <label for="entrada">Data de entrada</label>
+                        <input type="date" id="entrada" required>
+                    </div>
+
+                    <div class="campo">
+                        <label for="saida">Data de saída</label>
+                        <input type="date" id="saida" required>
+                    </div>
+
+                </div>
+
+
+                <div class="campo">
+                    <label for="acomodacao">Tipo de acomodação</label>
+
+                    <select id="acomodacao" required>
+
+                        <option value="">Escolha sua acomodação</option>
+
+                        <option value="Quarto Standard">Quarto Standard</option>
+
+                        <option value="Quarto Luxo">Quarto Luxo</option>
+
+                        <option value="Suíte Premium">Suíte Premium</option>
+
+                    </select>
+
+                </div>
+
+
+                <div class="campo">
+                    <label for="observacoes">Observações adicionais</label>
+
+                    <textarea id="observacoes" rows="4"
+                        placeholder="Conte-nos se possui alguma necessidade especial..."></textarea>
+                </div>
+
+
+               <a href="index.html">
+                    <button type="submit" class="botao-enviar">
+                        Solicitar reserva
+                    </button>
+                </a>
+
+
+                <div id="mensagem"></div>
+
+            </form>
+
+        </section>
+
+    </main>
+
+
+
+    <footer class="footer-pousada">
+  <div class="footer-container">
+    
+    <!-- Sobre a Pousada -->
+    <div class="footer-col">
+      <h3>monte claro</h3>
+      <p>O seu refúgio ideal para relaxar e aproveitar a natureza com todo o conforto.</p>
+    </div>
+
+    <!-- Links Rápidos -->
+    <div class="footer-col">
+      <h4>Navegação</h4>
+      <ul>
+        <li><a href="#acomodacoes">Acomodações</a></li>
+        <li><a href="#reservas">Reservas</a></li>
+        <li><a href="#sobre">Sobre Nós</a></li>
+        <li><a href="#contato">Contato</a></li>
+      </ul>
+    </div>
+
+    <!-- Contato -->
+    <div class="footer-col">
+      <h4>Contato</h4>
+      <p>📍 Montanha grande, - mont Paradaise</p>
+      <p>📞 (11)4002-8922 </p>
+      <p>✉️ monte@claro.com.br</p>
+    </div>
+
+  </div>
+
+  <!-- Direitos Autorais -->
+  <div class="footer-bottom">
+    <p>&copy; 2026 monte claro. Todos os direitos reservados.</p>
+  </div>
+</footer>
+
+
+        
+</html>
