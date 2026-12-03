@@ -1,0 +1,586 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #d3d3d3;
+}
+
+
+
+.cabecalho {
+    width: 100%;
+    position: fixed;
+    z-index: 2;
+    height: 80px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 50px;
+    background: linear-gradient(
+        135deg,
+        #f8f8f7,
+        #fffcfc,
+        #cfcfcf
+    );
+}
+
+.logo {
+    color: #030303;
+}
+
+.logo h1 {
+    font-size: 28px;
+    font-family: Georgia, serif;
+}
+
+.logo span {
+    font-size: 10px;
+    letter-spacing: 2px;
+}
+
+
+.menu {
+    display: flex;
+    gap: 35px;
+}
+
+.menu a {
+    text-decoration: none;
+    color: #000000;
+    font-size: 15px;
+}
+
+.menu a:hover {
+    color: #795c00;
+}
+
+
+.botao {
+    text-decoration: none;
+
+    background-color: #000000;
+    color: white;
+
+    padding: 13px 25px;
+    border-radius: 4px;
+
+    font-size: 14px;
+}
+
+.botao:hover {
+    background-color: #929292;
+}
+
+
+
+
+
+
+.veja{
+    display: flex;
+    justify-content:center;
+    align-items: center;
+    font-size: 40px;
+    color: #ecf0f1;
+    padding-top: 25px;
+
+}
+
+
+.reservar {
+    border: 1px solid #aebaa3;
+    padding: 10px 20px;
+    border-radius: 8px;
+}
+
+
+
+.galeria {
+    width: 90%;
+    max-width: 1200px;
+
+    margin: auto;
+
+    padding: 15vh 0 60px; 
+    
+}
+
+
+
+
+.categorias {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+
+    gap: 15px;
+
+    margin-bottom: 30px;
+}
+
+.categorias button {
+    background-color: transparent;
+
+    border: 1px solid #d4cec2;
+    border-radius: 7px;
+
+    padding: 11px 25px;
+
+    font-size: 13px;
+    color: #555;
+
+    cursor: pointer;
+}
+
+.categorias button:hover {
+    background-color: #e7e4dc;
+}
+
+.categorias .ativo {
+    background-color: #53634d;
+    border-color: #53634d;
+
+    color: white;
+}
+
+
+
+
+.fotos {
+    display: grid;
+
+    grid-template-columns: repeat(4, 1fr);
+
+    grid-auto-rows: 200px;
+
+    gap: 12px;
+}
+
+
+
+
+.foto {
+    width: 100%;
+    height: 100%;
+
+    overflow: hidden;
+
+    border-radius: 6px;
+}
+
+.foto img {
+    width: 100%;
+    height: 100%;
+
+    display: block;
+
+    object-fit: cover;
+    object-position: center;
+
+    transition: transform 0.4s ease;
+}
+
+
+
+
+.foto-grande {
+    grid-column: span 2;
+}
+
+
+
+
+.foto:hover img {
+    transform: scale(1.05);
+}
+
+
+
+
+.rodape {
+    text-align: center;
+
+    padding: 25px 0 35px;
+
+    color: #68715e;
+}
+
+.linha {
+    width: 70px;
+    height: 1px;
+
+    margin: 0 auto 15px;
+
+    background-color: #bfc3b8;
+}
+
+.rodape h3 {
+    font-size: 12px;
+    font-weight: normal;
+
+    letter-spacing: 3px;
+
+    margin-bottom: 8px;
+}
+
+.rodape p {
+    font-size: 9px;
+    letter-spacing: 3px;
+}
+
+.footer-pousada {
+    background-color: #1a252f;
+    color: #ecf0f1;
+    font-family: Arial, sans-serif;
+    padding-top: 40px;
+  }
+  
+  .footer-container {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 0 20px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 30px;
+  }
+  
+  .footer-col {
+    flex: 1;
+    min-width: 220px;
+  }
+  
+  .footer-col h3 {
+    font-size: 20px;
+    margin-bottom: 15px;
+    color: #f39c12; /* Cor de destaque */
+  }
+  
+  .footer-col h4 {
+    font-size: 16px;
+    margin-bottom: 15px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+  }
+  
+  .footer-col p {
+    font-size: 14px;
+    line-height: 1.6;
+    color: #bdc3c7;
+    margin-bottom: 10px;
+  }
+  
+  .footer-col ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+  }
+  
+  .footer-col ul li {
+    margin-bottom: 8px;
+  }
+  
+  .footer-col ul li a {
+    color: #bdc3c7;
+    text-decoration: none;
+    font-size: 14px;
+    transition: color 0.3s;
+  }
+  
+  .footer-col ul li a:hover {
+    color: #f39c12;
+  }
+  
+  /* Barra inferior de direitos autorais */
+  .footer-bottom {
+    text-align: center;
+    border-top: 1px solid #34495e;
+    margin-top: 30px;
+    padding: 15px 0;
+    font-size: 13px;
+    color: #7f8c8d;
+  }
+
+
+/* =====================================
+   RESPONSIVIDADE - GALERIA E RODAPÉ
+===================================== */
+
+/* TABLETS */
+@media screen and (max-width: 768px) {
+
+    /* CABEÇALHO */
+    .cabecalho {
+        box-sizing: border-box;
+        width: 100%;
+        height: auto;
+        min-height: 185px;
+
+        position: fixed;
+        top: 0;
+        left: 0;
+
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+
+        padding: 15px 15px 20px;
+        gap: 15px;
+    }
+
+    .logo {
+        text-align: center;
+    }
+
+    .logo h1 {
+        font-size: 30px;
+    }
+
+    .logo span {
+        display: block;
+        font-size: 10px;
+    }
+
+    .menu {
+        width: 100%;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-wrap: wrap;
+        gap: 12px 22px;
+    }
+
+    .menu a {
+        font-size: 14px;
+    }
+
+    .botao {
+        display: block;
+        padding: 11px 25px;
+        text-align: center;
+    }
+
+    /* TÍTULO */
+    .veja {
+        font-size: 34px;
+        padding-top: 15px;
+        text-align: center;
+    }
+
+    /* GALERIA */
+    .galeria {
+        width: 92%;
+        padding-top: 220px;
+        padding-bottom: 45px;
+    }
+
+    .categorias {
+        gap: 10px;
+        margin-bottom: 25px;
+    }
+
+    .categorias button {
+        padding: 10px 18px;
+        font-size: 12px;
+    }
+
+    .fotos {
+        grid-template-columns: repeat(3, 1fr);
+        grid-auto-rows: 170px;
+        gap: 10px;
+    }
+
+    .foto-grande {
+        grid-column: span 2;
+    }
+
+    /* RODAPÉ */
+    .footer-container {
+        gap: 25px;
+    }
+
+    .footer-col {
+        min-width: 200px;
+    }
+}
+
+
+/* CELULARES */
+@media screen and (max-width: 480px) {
+
+    /* CABEÇALHO */
+    .cabecalho {
+        box-sizing: border-box;
+        width: 100%;
+        height: auto;
+        min-height: 185px;
+
+        position: fixed;
+        top: 0;
+        left: 0;
+
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+
+        padding: 14px 12px 18px;
+        gap: 14px;
+    }
+
+    /* LOGO */
+    .logo {
+        text-align: center;
+    }
+
+    .logo h1 {
+        font-size: 29px;
+    }
+
+    .logo span {
+        display: block;
+        font-size: 10px;
+        letter-spacing: 2px;
+    }
+
+    /* MENU */
+    .menu {
+        width: 100%;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-wrap: wrap;
+        gap: 12px 17px;
+    }
+
+    .menu a {
+        font-size: 13px;
+    }
+
+    /* BOTÃO */
+    .botao {
+        display: block;
+        padding: 11px 24px;
+        font-size: 14px;
+        text-align: center;
+    }
+
+    /* TÍTULO */
+    .veja {
+        font-size: 27px;
+        padding-top: 10px;
+        text-align: center;
+    }
+
+    /* ÁREA DA GALERIA */
+    .galeria {
+        width: 94%;
+        padding-top: 215px;
+        padding-bottom: 35px;
+    }
+
+    /* CATEGORIAS */
+    .categorias {
+        display: flex;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 9px;
+        margin-bottom: 22px;
+    }
+
+    .categorias button {
+        padding: 9px 13px;
+        font-size: 11px;
+    }
+
+    /* FOTOS */
+    .fotos {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        grid-auto-rows: 145px;
+        gap: 9px;
+    }
+
+    .foto {
+        width: 100%;
+        height: 100%;
+        overflow: hidden;
+    }
+
+    .foto img {
+        width: 100%;
+        height: 100%;
+        display: block;
+        object-fit: cover;
+        object-position: center;
+    }
+
+    .foto-grande {
+        grid-column: span 2;
+    }
+
+    /* RODAPÉ DA GALERIA */
+    .rodape {
+        padding: 25px 15px 30px;
+    }
+
+    .rodape h3 {
+        font-size: 11px;
+        letter-spacing: 2px;
+    }
+
+    .rodape p {
+        font-size: 8px;
+        letter-spacing: 2px;
+    }
+
+    /* RODAPÉ PRINCIPAL */
+    .footer-pousada {
+        padding-top: 30px;
+    }
+
+    .footer-container {
+        display: flex;
+        flex-direction: column;
+        gap: 25px;
+        padding: 0 22px;
+    }
+
+    .footer-col {
+        width: 100%;
+        min-width: 0;
+    }
+
+    .footer-col h3 {
+        font-size: 19px;
+    }
+
+    .footer-col h4 {
+        font-size: 15px;
+    }
+
+    .footer-col p {
+        font-size: 13px;
+    }
+
+    .footer-col ul li a {
+        font-size: 13px;
+    }
+
+    .footer-bottom {
+        margin-top: 25px;
+        padding: 15px 12px;
+        font-size: 11px;
+    }
+
+    /* EVITAR ROLAGEM LATERAL */
+    body {
+        overflow-x: hidden;
+    }
+}
+
+

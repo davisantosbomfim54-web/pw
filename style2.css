@@ -1,0 +1,600 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family:Arial, Helvetica, sans-serif;
+  color: #000000;
+  background-color: #fff;
+}
+
+.cabecalho {
+    width: 100%;
+    height: 80px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 60px;
+    background: rgba(255, 255, 255, 0.15);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    position: fixed;
+    z-index: 99999;
+}
+
+
+.logo {
+    color: #ffffff;
+}
+
+.logo h1 {
+    font-size: 28px;
+    font-family: Georgia, serif;
+}
+
+.logo span {
+    font-size: 10px;
+    letter-spacing: 2px;
+}
+
+
+.menu {
+    display: flex;
+    gap: 35px;
+}
+
+.menu a {
+    text-decoration: none;
+    color: #f7faf7;
+    font-size: 15px;
+}
+
+.menu a:hover {
+    color: #795c00;
+}
+
+
+.botao {
+    text-decoration: none;
+
+    background-color: #000000;
+    color: white;
+
+    padding: 13px 25px;
+    border-radius: 4px;
+
+    font-size: 14px;
+}
+
+.botao:hover {
+    background-color: #929292;
+}
+
+
+/* BANNER */
+
+.banner {
+    height: 350px;
+
+    background-image:
+    linear-gradient(rgba(0,0,0,0.45), rgba(0,0,0,0.45)),
+    url("imagens/reserva.jpg");
+
+    background-size: cover;
+    background-position: center;
+    background-image: url(../images/acampamento.jpg);
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+.banner-texto {
+    color: white;
+    padding: 20px;
+}
+
+.banner-texto h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 48px;
+    margin-bottom: 18px;
+}
+
+.banner-texto p {
+    font-size: 17px;
+    line-height: 1.6;
+}
+
+
+/* ÁREA DE RESERVA */
+
+.area-reserva {
+    max-width: 850px;
+    margin: 70px auto;
+    padding: 45px;
+    background-color: white;
+    border-radius: 10px;
+
+    box-shadow: 0 5px 25px rgba(0,0,0,0.08);
+}
+
+.titulo-reserva {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.titulo-reserva span {
+    color: #9b8058;
+    font-size: 12px;
+    letter-spacing: 4px;
+}
+
+.titulo-reserva h2 {
+    font-family: 'Playfair Display', serif;
+    color: #493522;
+    font-size: 34px;
+    margin: 12px 0;
+}
+
+.titulo-reserva p {
+    color: #777;
+    font-size: 15px;
+}
+
+
+/* CAMPOS */
+
+.grupo-campos {
+    display: flex;
+    gap: 20px;
+}
+
+.campo {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    margin-bottom: 22px;
+}
+
+.campo label {
+    color: #493522;
+    font-weight: bold;
+    font-size: 14px;
+    margin-bottom: 10px;
+}
+
+.campo input,
+.campo select,
+.campo textarea {
+    width: 100%;
+    padding: 14px;
+    border: 1px solid #d8d0c3;
+    border-radius: 5px;
+    background-color: #faf9f6;
+
+    font-size: 14px;
+    font-family: Arial, sans-serif;
+
+    outline: none;
+}
+
+.campo input:focus,
+.campo select:focus,
+.campo textarea:focus {
+    border-color: #9b8058;
+}
+
+.campo textarea {
+    resize: vertical;
+}
+
+
+/* BOTÃO */
+
+.botao-enviar {
+    width: 100%;
+    padding: 17px;
+
+    background-color: #493522;
+    color: white;
+
+    border: none;
+    border-radius: 5px;
+
+    font-size: 16px;
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+.botao-enviar:hover {
+    background:
+        linear-gradient(
+            rgba(75, 45, 5, 0.72),
+            rgb(50, 33, 10)
+        ),
+}
+
+
+#mensagem {
+    margin-top: 20px;
+    text-align: center;
+    font-size: 15px;
+    line-height: 1.6;
+}
+
+
+
+.footer-pousada {
+  background-color: #1a252f;
+  color: #ecf0f1;
+  font-family: Arial, sans-serif;
+  padding-top: 40px;
+}
+
+.footer-container {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 0 20px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 30px;
+}
+
+.footer-col {
+  flex: 1;
+  min-width: 220px;
+}
+
+.footer-col h3 {
+  font-size: 20px;
+  margin-bottom: 15px;
+  color: #f39c12; /* Cor de destaque */
+}
+
+.footer-col h4 {
+  font-size: 16px;
+  margin-bottom: 15px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.footer-col p {
+  font-size: 14px;
+  line-height: 1.6;
+  color: #bdc3c7;
+  margin-bottom: 10px;
+}
+
+.footer-col ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.footer-col ul li {
+  margin-bottom: 8px;
+}
+
+.footer-col ul li a {
+  color: #bdc3c7;
+  text-decoration: none;
+  font-size: 14px;
+  transition: color 0.3s;
+}
+
+.footer-col ul li a:hover {
+  color: #f39c12;
+}
+
+/* Barra inferior de direitos autorais */
+.footer-bottom {
+  text-align: center;
+  border-top: 1px solid #34495e;
+  margin-top: 30px;
+  padding: 15px 0;
+  font-size: 13px;
+  color: #7f8c8d;
+}
+
+
+/* =====================================
+   RESPONSIVIDADE - RESERVAS
+===================================== */
+
+/* TABLETS */
+@media screen and (max-width: 768px) {
+
+    /* CABEÇALHO */
+    .cabecalho {
+        width: 100%;
+        height: auto;
+        min-height: 185px;
+        position: fixed;
+        top: 0;
+        left: 0;
+
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+
+        padding: 15px 20px 20px;
+        gap: 15px;
+    }
+
+    .logo {
+        text-align: center;
+    }
+
+    .logo h1 {
+        font-size: 30px;
+    }
+
+    .logo span {
+        display: block;
+        font-size: 10px;
+    }
+
+    .menu {
+        width: 100%;
+        display: flex;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 12px 22px;
+    }
+
+    .menu a {
+        font-size: 14px;
+    }
+
+    .botao {
+        padding: 11px 24px;
+    }
+
+    /* BANNER */
+    .banner {
+        height: 380px;
+        background-position: center;
+    }
+
+    .banner-texto {
+        padding: 20px;
+    }
+
+    .banner-texto h2 {
+        font-size: 38px;
+    }
+
+    .banner-texto p {
+        font-size: 16px;
+    }
+
+    /* FORMULÁRIO */
+    .area-reserva {
+        width: 90%;
+        margin: 50px auto;
+        padding: 35px 25px;
+    }
+
+    .titulo-reserva h2 {
+        font-size: 30px;
+    }
+
+    .grupo-campos {
+        gap: 15px;
+    }
+
+    .campo input,
+    .campo select,
+    .campo textarea {
+        padding: 12px;
+    }
+
+    /* RODAPÉ */
+    .footer-container {
+        gap: 25px;
+    }
+
+    .footer-col {
+        min-width: 200px;
+    }
+}
+
+
+/* CELULARES */
+@media screen and (max-width: 480px) {
+
+    /* CABEÇALHO CENTRALIZADO */
+    .cabecalho {
+        width: 100%;
+        height: auto;
+        min-height: 185px;
+
+        position: fixed;
+        top: 0;
+        left: 0;
+
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+
+        padding: 14px 12px 18px;
+        gap: 14px;
+    }
+
+    /* LOGO */
+    .logo {
+        text-align: center;
+        color: white;
+    }
+
+    .logo h1 {
+        font-size: 29px;
+    }
+
+    .logo span {
+        display: block;
+        font-size: 10px;
+        letter-spacing: 2px;
+    }
+
+    /* MENU */
+    .menu {
+        width: 100%;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-wrap: wrap;
+        gap: 12px 17px;
+    }
+
+    .menu a {
+        font-size: 13px;
+        color: #f7faf7;
+    }
+
+    /* BOTÃO RESERVAR */
+    .botao {
+        display: block;
+        padding: 11px 24px;
+        font-size: 14px;
+        text-align: center;
+    }
+
+    /* BANNER */
+    .banner {
+        height: 350px;
+        background-position: center;
+        padding: 0 12px;
+    }
+
+    .banner-texto {
+        padding: 15px;
+    }
+
+    .banner-texto h2 {
+        font-size: 30px;
+        margin-bottom: 12px;
+    }
+
+    .banner-texto p {
+        font-size: 14px;
+        line-height: 1.5;
+    }
+
+    /* ÁREA DE RESERVA */
+    .area-reserva {
+        width: 92%;
+        margin: 35px auto;
+        padding: 28px 18px;
+        border-radius: 8px;
+    }
+
+    /* TÍTULO DO FORMULÁRIO */
+    .titulo-reserva {
+        margin-bottom: 28px;
+    }
+
+    .titulo-reserva span {
+        font-size: 10px;
+        letter-spacing: 3px;
+    }
+
+    .titulo-reserva h2 {
+        font-size: 26px;
+        line-height: 1.3;
+    }
+
+    .titulo-reserva p {
+        font-size: 13px;
+        line-height: 1.5;
+    }
+
+    /* CAMPOS UM ABAIXO DO OUTRO */
+    .grupo-campos {
+        display: flex;
+        flex-direction: column;
+        gap: 0;
+    }
+
+    .campo {
+        width: 100%;
+        margin-bottom: 18px;
+    }
+
+    .campo label {
+        font-size: 13px;
+        margin-bottom: 8px;
+    }
+
+    .campo input,
+    .campo select,
+    .campo textarea {
+        width: 100%;
+        padding: 13px 11px;
+        font-size: 14px;
+    }
+
+    .campo textarea {
+        min-height: 100px;
+    }
+
+    /* BOTÃO DE ENVIAR */
+    .botao-enviar {
+        width: 100%;
+        padding: 15px;
+        font-size: 15px;
+    }
+
+    #mensagem {
+        font-size: 13px;
+    }
+
+    /* RODAPÉ */
+    .footer-pousada {
+        padding-top: 30px;
+    }
+
+    .footer-container {
+        display: flex;
+        flex-direction: column;
+        gap: 25px;
+        padding: 0 22px;
+    }
+
+    .footer-col {
+        width: 100%;
+        min-width: 0;
+    }
+
+    .footer-col h3 {
+        font-size: 19px;
+    }
+
+    .footer-col h4 {
+        font-size: 15px;
+    }
+
+    .footer-col p,
+    .footer-col ul li a {
+        font-size: 13px;
+    }
+
+    .footer-bottom {
+        margin-top: 25px;
+        padding: 15px 12px;
+        font-size: 11px;
+        text-align: center;
+    }
+
+    /* EVITA ROLAGEM LATERAL */
+    body {
+        overflow-x: hidden;
+    }
+}
